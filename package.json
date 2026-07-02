@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-sample-plugin",
+	"name": "dark-mode-button",
 	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"description": "Ribbon toggle for dark/light mode.",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {
